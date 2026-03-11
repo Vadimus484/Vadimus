@@ -1,0 +1,33 @@
+{
+ "name": "mini-clicker-next",
+ "version": "0.1.0",
+ "private": true,
+ "scripts": {
+   "dev": "node src/scripts/init-data.js && next dev",
+   "build": "node src/scripts/init-data.js && next build",
+   "start": "node src/scripts/init-data.js && next start",
+   "lint": "next lint",
+   "test": "node src/scripts/test-deploy.js",
+   "init-data": "node src/scripts/init-data.js",
+   "check-deploy": "node src/scripts/check-deployment.js",
+   "deploy": "npx vercel",
+   "deploy:prod": "npx vercel --prod"
+ },
+ "dependencies": {
+   "next": "^14.2.33",
+   "react": "^18",
+   "react-dom": "^18",
+   "styled-components": "^6.1.0"
+ },
+ "devDependencies": {
+   "@types/node": "^20",
+   "@types/react": "^18",
+   "@types/react-dom": "^18",
+   "eslint": "^8",
+   "eslint-config-next": "^14.2.33",
+   "next-pwa": "^5.6.0",
+   "typescript": "^5",
+   "vercel": "^48.1.6"
+ }
+}
+
